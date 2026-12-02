@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#100729" />
+  <meta name="description" content="Enter the Arcane Portal: a magical browser installer for Papa Snurf's Dungeon Assistant, made for the classic 2.8-inch ESP32 CYD." />
+  <title>Arcane Portal • Papa Snurf's Dungeon Assistant</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+  <script src="app.js" defer></script>
+  <script src="dice.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="glow glow--one" aria-hidden="true"></div>
+  <div class="glow glow--two" aria-hidden="true"></div>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Papa Snurf's Arcane Portal, home">
+        <img class="brand-seal" src="artwork/snurf-seal.webp" width="320" height="312" alt="" aria-hidden="true" />
+        <span><strong>PAPA SNURF'S</strong><small>ARCANE PORTAL</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#ritual">The ritual</a>
+        <a href="#features">The magic</a>
+        <a href="#faq">Scrolls &amp; answers</a>
+      </nav>
+      <a class="nav-cta" href="#installer">OPEN THE PORTAL <span aria-hidden="true">✧</span></a>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero" aria-labelledby="hero-heading">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> THE OFFICIAL SUMMONING CHAMBER <span class="tiny-star">✦</span></div>
+          <div class="hero-topline" aria-hidden="true">✧ &nbsp; ᚠ &nbsp; ✧ &nbsp; ᛟ &nbsp; ✧ &nbsp; ᚹ &nbsp; ✧</div>
+          <h1 id="hero-heading">Your dungeon.<br/><em>Your destiny.</em><br/><span class="text-glow">One little device.</span></h1>
+          <p class="intro">Adventurers, gather 'round. The gateway to your tabletop sidekick is right here. Connect your classic CYD, invoke the installer, and let <strong>Papa Snurf's Dungeon Assistant</strong> handle the tiny details of your very big quests.</p>
+          <div class="hero-actions">
+            <a href="#installer" class="button button--primary"><span class="button-icon" aria-hidden="true">✦</span> Enter the Flashing Chamber <span aria-hidden="true">↗</span></a>
+            <a href="#ritual" class="button button--outline">How the magic works <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-pills" aria-label="Project features"><span>⚔️ Player &amp; DM</span><span>🎲 Dice Forge</span><span>✧ Arcane Vault</span></div>
+          <p class="hero-footnote">Made for the <strong>classic ESP32-2432S028R</strong> • 2.8″ portrait CYD</p>
+        </div>
+        <div class="hero-art-wrap">
+          <div class="orbital orbital--one" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span></div>
+          <div class="orbital orbital--two" aria-hidden="true"></div>
+          <div class="art-light" aria-hidden="true"></div>
+          <figure class="hero-art">
+            <img src="artwork/approved-portal.webp" width="1086" height="1448" fetchpriority="high" alt="The approved Papa Snurf artwork: a blue-skinned elven wizard holding a luminous crystal staff and a spellbook in an ornate purple-and-gold portal." />
+          </figure>
+          <div class="floating-label floating-label--top"><span aria-hidden="true">✧</span> ADVENTURE AWAITS</div>
+          <div class="floating-label floating-label--bottom"><span aria-hidden="true">✦</span> FORGED FOR GAME NIGHT</div>
+        </div>
+      </section>
+
+      <div class="ticker" aria-hidden="true"><span>✦</span> THE DICE HAVE SPOKEN <span>◆</span> MAY YOUR ROLLS BE LEGENDARY <span>✦</span> THE DICE HAVE SPOKEN <span>◆</span> MAY YOUR ROLLS BE LEGENDARY <span>✦</span></div>
+
+      <section id="ritual" class="section ritual" aria-labelledby="ritual-heading">
+        <div class="section-header">
+          <p class="kicker">THE INITIATION</p>
+          <h2 id="ritual-heading">Three steps to <em>awaken the magic</em></h2>
+          <p>Even ancient enchantments can be surprisingly easy. A USB cable, a compatible browser, and a smidge of bravery are all you need.</p>
+        </div>
+        <div class="ritual-grid">
+          <article class="step-card"><div class="step-number">01 <span aria-hidden="true">✦</span></div><div class="step-art step-art--cable" aria-hidden="true"><svg viewBox="0 0 120 110" width="124" height="108" fill="none"><path d="M34 75V65C34 48 45 48 59 48h6c14 0 20-11 20-23" stroke="#5DE5F5" stroke-width="6" stroke-linecap="round"/><rect x="20" y="70" width="27" height="18" rx="4" fill="#0E5EA5" stroke="#FFD67D" stroke-width="3"/><rect x="25" y="86" width="17" height="10" rx="2" fill="#1D2969" stroke="#FFD67D" stroke-width="2"/><path d="M75 13h20v13H75z" fill="#382568" stroke="#FFD67D" stroke-width="3"/><path d="M81 9v4m8-4v4" stroke="#FFD67D" stroke-width="3"/><circle cx="61" cy="33" r="3" fill="#FFDA88"/><path d="M101 49l4 5-4 5-4-5z" fill="#FFB347"/></svg></div><h3>Bring your relic</h3><p>Plug in your <strong>classic ESP32-2432S028R CYD</strong> using a USB cable that carries data. Back up existing heroes and encounters first.</p></article>
+          <article class="step-card"><div class="step-number">02 <span aria-hidden="true">✦</span></div><div class="step-art step-art--browser" aria-hidden="true"><svg viewBox="0 0 120 110" width="124" height="108" fill="none"><rect x="13" y="22" width="94" height="68" rx="9" fill="#231153" stroke="#FFD67D" stroke-width="3"/><path d="M13 42h94" stroke="#FFD67D" stroke-width="2"/><circle cx="24" cy="32" r="3" fill="#FF8BD7"/><circle cx="36" cy="32" r="3" fill="#5DE5F5"/><circle cx="48" cy="32" r="3" fill="#FFCE73"/><path d="M60 52l8 14-8 18-8-18 8-14z" fill="#89EFFF" stroke="#D6F8FF" stroke-width="2"/><path d="M39 66h14m14 0h14" stroke="#C5A1FF" stroke-width="2"/></svg></div><h3>Open the portal</h3><p>Use <strong>Chrome or Edge</strong> on desktop and open the site over HTTPS. Grant the installer access to the board's serial port.</p></article>
+          <article class="step-card"><div class="step-number">03 <span aria-hidden="true">✦</span></div><div class="step-art step-art--spark" aria-hidden="true"><svg viewBox="0 0 120 110" width="124" height="108" fill="none"><path d="M60 10l10 31 31 10-31 10-10 31-10-31-31-10 31-10z" fill="#FFD27E" stroke="#FFF5BF" stroke-width="2"/><path d="M60 30l6 15 15 6-15 6-6 15-6-15-15-6 15-6z" fill="#4FD9FA"/><path d="M20 16l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM96 77l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#BC8BFF"/></svg></div><h3>Summon &amp; start</h3><p>Check the release and erase options, run the installer, then unplug and restart. Choose <strong>Player or DM</strong> on your device.</p></article>
+        </div>
+      </section>
+
+      <section id="installer" class="section installer-section" aria-labelledby="installer-heading">
+        <div class="installer-stars" aria-hidden="true">✧ &nbsp; ✦ &nbsp; ᚹ &nbsp; ✧ &nbsp; ᛟ &nbsp; ✦ &nbsp; ✧</div>
+        <div class="install-frame">
+          <div class="install-engraving" aria-hidden="true"><span>◆</span> PAPA SNURF'S WORKSHOP <span>◆</span></div>
+          <div class="install-content">
+            <div class="install-left">
+              <p class="kicker">✧ THE SUMMONING CIRCLE ✧</p>
+              <h2 id="installer-heading">Ready to <em>cast the install spell?</em></h2>
+              <p class="install-lead">Your computer and CYD will meet here. No command line. No arcane incantations. Just a careful, guided firmware installation.</p>
+              <div class="check-grid" aria-label="Requirements">
+                <div><span aria-hidden="true">⌁</span> Classic 2.8″ CYD <strong>ESP32</strong></div>
+                <div><span aria-hidden="true">✦</span> Desktop <strong>Chrome / Edge</strong></div>
+                <div><span aria-hidden="true">◇</span> USB <strong>data cable</strong></div>
+                <div><span aria-hidden="true">✧</span> Backed-up <strong>save data</strong></div>
+              </div>
+              <div class="release-panel" id="release-panel">
+                <div class="release-head"><span class="status-orb status-orb--pending" id="release-orb" aria-hidden="true"></span><div><span class="release-caption">CURRENT SPELLBOOK</span><strong id="release-title">Release not yet loaded</strong></div><span class="release-chip" id="release-chip">CHECKING</span></div>
+                <div class="release-details"><div><span>Build</span><strong id="release-version">—</strong></div><div><span>Hardware</span><strong>ESP32-2432S028R</strong></div><div><span>Integrity</span><strong id="release-integrity">Pending</strong></div></div>
+                <p class="release-notes" id="release-notes">Checking the release information…</p>
+              </div>
+              <div class="backup-check"><label><input type="checkbox" id="backup-check" /><span class="checkbox-art" aria-hidden="true">✓</span><span>I understand that flashing can erase settings, saves, and calibration. I've backed up anything I want to keep.</span></label></div>
+              <div class="install-cta" id="install-action" aria-live="polite"><button class="button button--disabled" disabled>✦ &nbsp; Awaiting Approved Firmware</button></div>
+              <p class="install-message" id="install-message" role="status" aria-live="polite">Only a verified, approved release can unlock the installer.</p>
+            </div>
+            <aside class="install-side" aria-label="Installer reminders">
+              <div class="dice-forge" aria-label="Dice Forge: roll a twenty-sided die">
+                <div class="dice-stage">
+                  <div class="summon-ring" aria-hidden="true"></div>
+                  <button class="dice-button" id="roll-d20" type="button" aria-label="Roll the twenty-sided die" aria-describedby="dice-hint">
+                    <svg class="dice-face" viewBox="0 0 120 132" aria-hidden="true" focusable="false">
+                      <defs><linearGradient id="die-gem" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7751c3"/><stop offset=".48" stop-color="#392063"/><stop offset="1" stop-color="#171138"/></linearGradient><linearGradient id="die-gold"><stop stop-color="#fff0ae"/><stop offset="1" stop-color="#d58c41"/></linearGradient></defs>
+                      <path d="M60 4 113 35 113 96 60 128 7 96 7 35Z" fill="url(#die-gem)" stroke="url(#die-gold)" stroke-width="3" stroke-linejoin="round"/>
+                      <path d="M60 4 29 45 7 35M60 4 91 45 113 35M7 35 29 45 7 96M113 35 91 45 113 96M7 96 60 105 60 128M113 96 60 105M29 45H91L60 105Z" fill="none" stroke="#edc985" stroke-opacity=".8" stroke-width="1.6" stroke-linejoin="round"/>
+                      <path d="M29 45H91L60 105Z" fill="#1f124a" fill-opacity=".75"/>
+                      <text id="dice-value" x="60" y="73" text-anchor="middle" dominant-baseline="middle" fill="#fff1bb" font-size="29" font-weight="800" font-family="Cinzel, Georgia, serif">20</text>
+                    </svg>
+                  </button>
+                </div>
+                <span class="dice-hint" id="dice-hint">✧ TAP TO ROLL D20 ✧</span>
+                <p class="dice-result" id="dice-result" role="status" aria-live="polite">The dice await your fate.</p>
+              </div>
+              <div class="side-scroll"><div class="scroll-cap" aria-hidden="true">✦ THE KEEPER'S NOTE ✦</div><p>“A wise adventurer keeps a backup. A legendary adventurer keeps two.”</p><div class="side-signature">— Papa Snurf, probably</div></div>
+              <div class="side-hardware"><span class="status-orb status-orb--small"></span><span id="browser-status">Checking browser support…</span></div>
+            </aside>
+          </div>
+          <div class="install-engraving install-engraving--bottom" aria-hidden="true">✦ &nbsp; LET THE DICE DECIDE YOUR FATE — NOT YOUR USB CABLE &nbsp; ✦</div>
+        </div>
+      </section>
+
+      <section id="features" class="section magic" aria-labelledby="magic-heading">
+        <div class="section-header"><p class="kicker">SMALL SCREEN • HUGE ADVENTURES</p><h2 id="magic-heading">A pocket full of <em>possibilities</em></h2><p>Everything in one tiny wizard-powered companion, whether you're running the adventure or charging headfirst into it.</p></div>
+        <div class="magic-grid">
+          <article class="magic-card magic-card--blue"><div class="magic-icon">⚔</div><div class="magic-num">01 / THE HERO</div><h3>Character Forge</h3><p>Four character slots, hit points, spells, weapons, and the details that make a hero unforgettable.</p></article>
+          <article class="magic-card magic-card--purple"><div class="magic-icon">♜</div><div class="magic-num">02 / THE STORYTELLER</div><h3>DM Workshop</h3><p>Track encounters, initiative, foes and their fates. All the chaos, slightly less paperwork.</p></article>
+          <article class="magic-card magic-card--cyan"><div class="magic-icon">◇</div><div class="magic-num">03 / THE PARTY</div><h3>Party Link</h3><p>Connect compatible devices for shared tabletop action, with DM-controlled resolutions.</p></article>
+          <article class="magic-card magic-card--gold"><div class="magic-icon">✧</div><div class="magic-num">04 / THE ARCHIVES</div><h3>Arcane Vault</h3><p>Safeguard your characters and adventures on microSD. Preserve the tales worth telling again.</p></article>
+        </div>
+        <div class="compat-note"><span aria-hidden="true">✦</span><p><strong>One firmware. Two roles.</strong> Player and DM are selected inside Dungeon Assistant—not separate firmware downloads. The collection artwork and game content stored on microSD must be prepared separately.</p></div>
+      </section>
+
+      <section id="faq" class="section faq" aria-labelledby="faq-heading">
+        <div class="section-header"><p class="kicker">THE ANCIENT SCROLLS</p><h2 id="faq-heading">Questions from <em>the tavern</em></h2><p>Answers for would-be heroes, nervous wizards, and anyone who has ever fought a USB cable.</p></div>
+        <div class="faq-list">
+          <details><summary>Will this work on my CYD? <span aria-hidden="true">+</span></summary><p>This installer is intended only for the <strong>classic ESP32-2432S028R</strong>, 2.8-inch, 240 × 320 display model used by this project. Don't use it on ESP32-S3, 3.5-inch, 7-inch, or other variants—even if the connector looks similar. The installer checks the chip family, but cannot confirm every screen or pinout variation.</p></details>
+          <details><summary>Can I flash using Safari on my Mac? <span aria-hidden="true">+</span></summary><p>Use <strong>Google Chrome or Microsoft Edge on desktop</strong> for the best-supported Web Serial experience. Safari is not supported. Open the deployed page via HTTPS, not a copied local HTML file.</p></details>
+          <details><summary>Will my characters and adventures survive? <span aria-hidden="true">+</span></summary><p>Don't assume they will. Some information lives in the board's internal flash, and some is stored on microSD. A new installation can offer an erase choice, and partitions or data formats may change between editions. Export through Arcane Vault when possible, power off the CYD, and make an off-device copy of the entire microSD card before flashing.</p></details>
+          <details><summary>What's the difference between the website and the microSD cards? <span aria-hidden="true">+</span></summary><p>The web installer writes <strong>firmware to the ESP32 itself</strong>. It does not create, replace, or format Player / DM microSD cards or their illustrated collections. Follow your release's microSD card instructions separately, and preserve your existing saves.</p></details>
+          <details><summary>My computer doesn't see the device. Now what? <span aria-hidden="true">+</span></summary><p>Try a known USB <strong>data</strong> cable, connect directly rather than through a hub, close VS Code serial monitors or other apps holding the port, and reconnect. Some CYD boards need a USB serial driver or a manual reset. Keep other connected boards unplugged while installing.</p></details>
+          <details><summary>Why is the install spell locked? <span aria-hidden="true">+</span></summary><p>We only unlock the button for a verified release package containing an approved native-built firmware image. A development source archive is not a flashable release. This deliberate gate prevents installing outdated or untested builds just because they happen to exist.</p></details>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><div class="footer-main"><a href="#home" class="footer-brand"><span>✦</span> Papa Snurf's Dungeon Assistant</a><p>From tiny circuits, mighty adventures grow.</p></div><div class="footer-bottom"><span>CRAFTED FOR THE LIVING TABLE • NOT AN OFFICIAL D&amp;D PRODUCT</span><a href="#home">RETURN TO THE PORTAL ↑</a></div></footer>
+  </div>
+</body>
+</html>

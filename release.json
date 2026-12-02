@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "name": "Papa Snurf's Dungeon Assistant",
+  "version": null,
+  "edition": "Awaiting verified release",
+  "hardware": "ESP32-2432S028R (classic 2.8-inch CYD)",
+  "file": null,
+  "bytes": null,
+  "sha256": null,
+  "releaseNotes": "The site is ready. The installer unlocks when an approved, physically-tested firmware image is packaged."
+}
