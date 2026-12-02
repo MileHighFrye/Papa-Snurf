@@ -1,106 +1,133 @@
-# ✨ Papa Snurf's Arcane Web Flasher
+# ✨ Papa Snurf's Dungeon Assistant
 
-A fully styled, GitHub-Pages-ready installer site for **Papa Snurf's Dungeon Assistant** and the **classic ESP32-2432S028R / 2.8-inch CYD**. Inspired by the approved blue-elf landing artwork, with custom purple/gold/cyan theming, sparkles, an arcane installer frame, an interactive D20 (1–20, keyboard/touch accessible, reduced-motion support), onboarding, backups, a release-integrity gate, and FAQ.
+### Small Device. Grand Adventures. Endless Possibilities.
 
-## Important release state
+*Less bookkeeping. More storytelling.*
 
-**The provided Stage 2.5 B5b WIP archive contains no firmware binary and explicitly says `NOT FLASHABLE`.** It was used **only as the source of the approved portal artwork**. No untested firmware is included or enabled. The website operates as a real, deployable site now; its install button intentionally remains locked until an approved flash image is added.
+Welcome, adventurer!
 
-The **latest physically accepted R10.2 project source/build must be supplied separately**. Do not use the Stage 2.5 B5b archive to create a public release. This site does **not** re-create, synthesize or claim to contain that newer firmware.
+Papa Snurf's Dungeon Assistant is a pocket-sized digital companion for tabletop roleplaying games, bringing together the magic of traditional tabletop adventures and the possibilities of modern technology.
 
-## Preview locally
+Built for the affordable ESP32 touchscreen known as the Cheap Yellow Display (CYD), Papa Snurf transforms a little piece of hardware into an interactive collection of adventuring tools, magical archives, character management systems and connected tabletop experiences.
 
-Open `index.html` to see the design. For browser-accurate preview, from the site folder run:
+Whether you're a seasoned Dungeon Master, a first-time adventurer or simply someone who enjoys exploring strange and wonderful things, there's something here for you.
 
-```bash
-python3 -m http.server 8000
-```
+## 🔮 The Arcane Portal
 
-Go to `http://localhost:8000` in a desktop browser. The install action remains disabled. Live Web Serial installation requires a suitable browser and **HTTPS** for a hosted site (localhost is an allowed development exception).
+The Arcane Portal is the official home of Papa Snurf's web-based firmware installer.
 
-## Publish the website to GitHub Pages
+Designed to make getting started as simple as possible, the portal will allow you to install compatible firmware directly through your browser without requiring programming experience or specialized development software.
 
-1. Create a new GitHub repository, e.g. `papa-snurf-flasher`.
-2. Upload **the contents of this folder** to the repository root: `index.html`, `styles.css`, `app.js`, `dice.js`, `release.json`, `artwork/`, `tools/`, and everything else here.
-3. In the repository, go to **Settings → Pages → Build and deployment → Deploy from a branch → main / root → Save**.
-4. Open `https://YOUR-USERNAME.github.io/papa-snurf-flasher/` (replace with your actual username). Do not claim the flasher is live until the final binary has been published and real-device tests have passed.
-5. Add a unique custom domain later if you want; GitHub Pages supports HTTPS.
+**No coding. No complicated setup. Just a little technological sorcery.**
 
-The design works before publishing firmware. The install action remains disabled with the message **Awaiting Approved Firmware**.
+The portal is currently available for exploration. Firmware installation will become available following release validation.
 
-## Prepare a release after final firmware has passed acceptance
+## ⚔️ Discover the Magic
 
-**Release gates:**
+Papa Snurf's growing collection of features includes:
 
-- Final, approved PlatformIO source; no WIP; verify the hardware env `cyd_esp32_2432s028r` and same 4 MB layout.
-- Rebuild natively with `pio run -e cyd_esp32_2432s028r` from that approved source, and inspect the generated bootloader, partitions, boot_app0 and app binary.
-- Copy full microSD card(s) to a dated folder away from the device; perform Arcane Vault export and confirm saved characters/encounters.
-- Perform hands-on testing of **both** boards and roles; verify screen, touch, boots, save data, Party Link, and correct microSD collection card for each role. Avoid changing old partitions without an explicit data migration plan.
-- Prepare a merged ESP32 firmware image with **esptool**, and publish only the firmware matching that exact accepted source.
-
-Once you have the final build and `esptool` installed in your Python environment:
-
-```bash
-python3 -m pip install esptool
-python3 tools/publish_release.py \
-  --project /path/to/FINAL_APPROVED_PLATFORMIO_PROJECT \
-  --version 2.6.0-R10.2 \
-  --notes "Physically accepted R10.2 release; check card compatibility."
-```
-
-This creates a verified **candidate binary, manifest and release.json**. The install button **stays locked** while `enabled` is `false`. Paths are auto-located for the expected PlatformIO project layout; `--bootloader`, `--partitions`, `--boot-app0` and `--app` can be supplied if your build uses other paths. Use the actual release's version string, not the example.
-
-Only after **real-device acceptance**, run the same command with an additional explicit approval marker:
-
-```bash
-python3 tools/publish_release.py \
-  --project /path/to/FINAL_APPROVED_PLATFORMIO_PROJECT \
-  --version YOUR-VERIFIED-EDITION \
-  --notes "Your real release notes here" \
-  --publish --approval BOTH_CYDS_VALIDATED
-```
-
-Publish the updated `release.json`, `manifest.json` and `firmware/*.bin` to GitHub Pages. The website verifies that (1) the release is enabled, (2) the manifest matches exact chip family, image and offset, (3) firmware is present, (4) its bytes resemble a merged ESP32 image, and (5) **SHA-256 matches**. If **any** check fails the installer stays disabled. This is a consistency/integrity check, **not cryptographic authentication of the author**; only publish files from a trusted release source.
-
-### Firmware packaging details
-
-The script merges four native PlatformIO output images using the **ESP32 / 4 MB** layout and *DIO / 40 MHz* flash configuration. These must correspond to the same accepted build:
-
-| Offset | Image |
+| Feature | Discover |
 |---|---|
-| `0x1000` | ESP32 bootloader |
-| `0x8000` | partition table |
-| `0xE000` | Arduino boot_app0 |
-| `0x10000` | firmware app |
+| 🎲 **The Dice Forge** | Digital dice, modifiers, advantage and disadvantage. |
+| 🛡️ **Character Forge** | Create and manage multiple adventurers. |
+| ⚔️ **Encounter Workshop** | Organize encounters, combatants and initiative. |
+| 🔗 **Party Link** | Connect compatible devices for shared tabletop adventures. |
+| 📖 **The Spellbook** | Explore magical knowledge and spell references. |
+| ⚗️ **The Alchemist's Cabinet** | Discover curious specimens, mysterious ingredients and peculiar treasures. |
+| 🐉 **The Curious Bestiary** | Encounter strange creatures and uncover their stories. |
+| 📜 **The Forgotten Archives** | Explore mysterious documents, hidden knowledge and secrets. |
+| 🏰 **The Living Chronicles** | Discover original adventures and an expanding fantasy world. |
+| 💎 **The Arcane Vault** | Manage backups and safeguard your adventuring records. |
 
-It creates a merged 0-offset image compatible with [ESP Web Tools](https://esphome.github.io/esp-web-tools/) and asks the installer to offer an **erase-data choice** on new installations. **Do not assume that declining erase preserves data in all upgrade situations.** Repartitioning and old/new data formats can still break saved data. Do not use this site to flash any board other than the target classic CYD.
+Feature availability may vary by firmware edition and installed microSD content.
 
-## What's in the box
+## 🧙 Two Paths. One Adventure.
 
-- `index.html` — self-contained home page, installer and FAQ.
-- `styles.css` — responsive animation, sparkly magical layout, reduced-motion support.
-- `app.js` — release manifest and checksum validation; browser, HTTPS, backup gates; ESP Web Tools installer.
-- `artwork/approved-portal-original.png` — exact original approved portal illustration copied from project archive.
-- `artwork/approved-portal.webp` — visually optimized copy for fast web display.
-- `release.json` — defaults `enabled: false` (correct for current archive).
-- `tools/publish_release.py` — explicit, gated release packager (requires native-approved PlatformIO binaries and esptool).
-- `firmware/README.txt` — holds place for the *future* approved `.bin` file.
-- `.nojekyll` — bypasses GitHub Pages Jekyll processing.
+### The Adventurer
 
-## Browser support & known limitations
+Bring your character to life, manage your abilities, track your resources, roll dice and discover the mysteries of Papa Snurf's world.
 
-- **Recommend desktop Chrome or Edge** with Web Serial. Safari is not supported for this workflow.
-- USB **data** cable needed. Use one CYD at a time; close any serial monitor before connecting.
-- A USB flasher programs the ESP32; it **does not flash or provision microSD cards**. Player/DM microSD content must be prepared separately.
-- This site is a frontend. Hosting and flashing on the user's real hardware cannot be tested in the delivery environment; both must be validated after release.
-- The site's user-facing game-features section describes the broader project, but **the exact set in each release depends on the actual verified binary**.
+### The Dungeon Master
 
-ESP Web Tools documentation: <https://esphome.github.io/esp-web-tools/>  
-Espressif esptool merge documentation: <https://docs.espressif.com/projects/esptool/en/latest/esp32/esptool/basic-commands.html>
+Organize encounters, manage combatants, coordinate connected players and spend more time bringing your world to life.
 
-### Branding update
-The approved Snurf Seal supplied by the creator is preserved in `artwork/snurf-seal-original.jpeg`; the optimized header mark is `artwork/snurf-seal.webp`. The favicon uses the same artwork. No release or installer logic changed.
+Papa Snurf is designed to support the storyteller, not replace them. The Dungeon Master always has the final word.
 
+## 🛠️ What You'll Need
 
-### Mobile centering revision
-Responsive CSS prevents decorative rings from widening the viewport; the compact header is centered and stacked at phone widths. No firmware, release manifest or installer logic changes.
+- A compatible classic ESP32-2432S028R CYD with a 2.8-inch touchscreen.
+- A USB data cable.
+- A computer running Google Chrome or Microsoft Edge.
+- An optional FAT32-formatted microSD card for expanded artwork, collections, adventures and backups. A 16 GB card is recommended.
+
+Other ESP32 touchscreen models are not currently confirmed to be compatible.
+
+## 🌟 Begin Your Adventure
+
+Once the firmware installer becomes available:
+
+1. Visit the Arcane Portal.
+2. Connect your compatible CYD to your computer.
+3. Follow the guided firmware installation process.
+4. Prepare your microSD card with the appropriate Player or Dungeon Master content.
+5. Power on your device and begin your adventure!
+
+Always back up existing characters, encounters and microSD content before updating your device.
+
+Firmware installation requires a compatible desktop browser. The Arcane Portal can be explored on mobile devices, but mobile browsers may not support USB installation.
+
+## 🍄 A World Worth Exploring
+
+Papa Snurf is more than a collection of digital tabletop tools.
+
+Hidden within its archives is a growing world of peculiar creatures, enchanted plants, mysterious fungi, forgotten histories and relics of questionable origin.
+
+Meet eccentric characters. Uncover ancient secrets. Explore strange discoveries. Find wonder in unexpected places.
+
+Not every treasure is made of gold.
+
+And not every skeleton is looking for a fight.
+
+## 💜 Our Philosophy
+
+Papa Snurf is built around a few simple beliefs:
+
+- Technology should enhance creativity, not get in its way.
+- Tabletop gaming should be approachable, affordable and welcoming.
+- Accessibility and thoughtful design matter.
+- Curiosity, cooperation and imagination deserve to be rewarded.
+- The best adventures are the ones we create together.
+- A little absurdity makes almost everything better.
+
+This project is an independently developed creative experiment in bringing art, storytelling, accessible technology and tabletop gaming together.
+
+## 📚 Resources
+
+As the project grows, the Arcane Portal will become home to:
+
+- Firmware installations and updates
+- Player and Dungeon Master microSD content
+- The Pocket Companion user guide
+- Original adventures
+- Release notes
+- Troubleshooting and technical documentation
+
+## ⚒️ A Living Project
+
+Papa Snurf's Dungeon Assistant is actively evolving. New features, illustrations, stories and improvements are being developed with an emphasis on playability, reliability and creative exploration.
+
+It is intended as a tabletop companion rather than a complete automated rules engine.
+
+Browser-based firmware installation is powered by [ESP Web Tools](https://esphome.github.io/esp-web-tools/).
+
+Papa Snurf's Dungeon Assistant is an independent project and is not an official Wizards of the Coast product.
+
+---
+
+### May your curiosity be endless, your companions be true, and your dice be merciful.
+
+**The Dice Have Spoken.**
+
+*Made with imagination, curiosity and a healthy appreciation for the wonderfully absurd.*
+
+🧙‍♂️ **Welcome to the world of Papa Snurf.**
