@@ -1,4 +1,4 @@
-# ✨ Papa Snurf's Dungeon Assistant
+# Papa Snurf's Dungeon Assistant
 
 ### Small Device. Grand Adventures. Endless Possibilities.
 
@@ -12,7 +12,7 @@ Built for the affordable ESP32 touchscreen known as the Cheap Yellow Display (CY
 
 Whether you're a seasoned Dungeon Master, a first-time adventurer or simply someone who enjoys exploring strange and wonderful things, there's something here for you.
 
-## 🔮 The Arcane Portal
+## The Arcane Portal
 
 The Arcane Portal is the official home of Papa Snurf's web-based firmware installer.
 
@@ -22,7 +22,7 @@ Designed to make getting started as simple as possible, the portal will allow yo
 
 The portal is currently available for exploration. Firmware installation will become available following release validation.
 
-## ⚔️ Discover the Magic
+## Discover the Magic
 
 Papa Snurf's growing collection of features includes:
 
@@ -41,7 +41,7 @@ Papa Snurf's growing collection of features includes:
 
 Feature availability may vary by firmware edition and installed microSD content.
 
-## 🧙 Two Paths. One Adventure.
+## Two Paths. One Adventure.
 
 ### The Adventurer
 
@@ -53,7 +53,7 @@ Organize encounters, manage combatants, coordinate connected players and spend m
 
 Papa Snurf is designed to support the storyteller, not replace them. The Dungeon Master always has the final word.
 
-## 🛠️ What You'll Need
+##  What You'll Need
 
 - A compatible classic ESP32-2432S028R CYD with a 2.8-inch touchscreen.
 - A USB data cable.
@@ -62,7 +62,7 @@ Papa Snurf is designed to support the storyteller, not replace them. The Dungeon
 
 Other ESP32 touchscreen models are not currently confirmed to be compatible.
 
-## 🌟 Begin Your Adventure
+## Begin Your Adventure
 
 Once the firmware installer becomes available:
 
@@ -76,7 +76,7 @@ Always back up existing characters, encounters and microSD content before updati
 
 Firmware installation requires a compatible desktop browser. The Arcane Portal can be explored on mobile devices, but mobile browsers may not support USB installation.
 
-## 🍄 A World Worth Exploring
+## A World Worth Exploring
 
 Papa Snurf is more than a collection of digital tabletop tools.
 
@@ -88,7 +88,7 @@ Not every treasure is made of gold.
 
 And not every skeleton is looking for a fight.
 
-## 💜 Our Philosophy
+## Our Philosophy
 
 Papa Snurf is built around a few simple beliefs:
 
@@ -112,7 +112,7 @@ As the project grows, the Arcane Portal will become home to:
 - Release notes
 - Troubleshooting and technical documentation
 
-## ⚒️ A Living Project
+## A Living Project
 
 Papa Snurf's Dungeon Assistant is actively evolving. New features, illustrations, stories and improvements are being developed with an emphasis on playability, reliability and creative exploration.
 
