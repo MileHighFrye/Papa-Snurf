@@ -16,11 +16,11 @@ Whether you're a seasoned Dungeon Master, a first-time adventurer or simply some
 
 The Arcane Portal is the official home of Papa Snurf's web-based firmware installer.
 
-Designed to make getting started as simple as possible, the portal will allow you to install compatible firmware directly through your browser without requiring programming experience or specialized development software.
+Designed to make getting started as simple as possible, the portal allows you to install compatible firmware directly through your browser without requiring programming experience or specialized development software.
 
 **No coding. No complicated setup. Just a little technological sorcery.**
 
-The portal is currently available for exploration. Firmware installation will become available following release validation.
+Visit the [Arcane Portal](https://milehighfrye.github.io/Papa-Snurf/). Edition **2.6.0-G1.4.2** has passed a physical browser-based factory installation, touch, character creation, dice and restart check. The factory installer is for new or disposable classic CYDs only; it can overwrite all internal saves and settings. Save-preserving browser updates are not yet available.
 
 ## Discover the Magic
 
@@ -64,15 +64,15 @@ Other ESP32 touchscreen models are not currently confirmed to be compatible.
 
 ## Begin Your Adventure
 
-Once the firmware installer becomes available:
+For a fresh installation on a new or disposable CYD:
 
 1. Visit the Arcane Portal.
-2. Connect your compatible CYD to your computer.
+2. With the board powered off, remove its microSD card, then connect your compatible CYD to your computer.
 3. Follow the guided firmware installation process.
-4. Prepare your microSD card with the appropriate Player or Dungeon Master content.
+4. Prepare a separately verified matching role microSD card. The public R10.2 Player archive was accepted with 2.6.0-RC1; its compatibility with G1.4.2 has not yet been confirmed for this web release.
 5. Power on your device and begin your adventure!
 
-Always back up existing characters, encounters and microSD content before updating your device.
+Do not factory-flash a board containing data you need to preserve. Keep backups off-device.
 
 Firmware installation requires a compatible desktop browser. The Arcane Portal can be explored on mobile devices, but mobile browsers may not support USB installation.
 
@@ -103,11 +103,10 @@ This project is an independently developed creative experiment in bringing art, 
 
 ## 📚 Resources
 
-As the project grows, the Arcane Portal will become home to:
+The Arcane Portal currently offers factory installation, three illustrated guide editions and the R10.2 Player content archive. Future resources include:
 
-- Firmware installations and updates
-- Player and Dungeon Master microSD content
-- The Pocket Companion user guide
+- Save-preserving firmware updates
+- Additional compatible role microSD content
 - Original adventures
 - Release notes
 - Troubleshooting and technical documentation
